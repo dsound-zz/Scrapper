@@ -11,6 +11,7 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
+    "start": "tsx index.ts",
     "test": "npm test"
   },
   "dependencies": {
@@ -22,6 +23,8 @@
   },
   "devDependencies": {
     "@types/node": "^24.10.1",
-    "@types/stopword": "^2.0.3"
+    "@types/stopword": "^2.0.3",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
   }
 }
