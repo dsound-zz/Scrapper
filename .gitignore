@@ -1,0 +1,72 @@
+# ─── Node ────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+.pnpm-store/
+
+# ─── Environment Variables ────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.production.local
+.env.test.local
+
+# ─── Build Outputs ───────────────────────────────────────────────────
+dist/
+build/
+out/
+coverage/
+.tmp/
+temp/
+tmp/
+
+# ─── TypeScript ──────────────────────────────────────────────────────
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# ─── Logs ────────────────────────────────────────────────────────────
+logs/
+*.log
+*.log.*
+debug.log
+
+# ─── Playwright / Puppeteer ───────────────────────────────────────────
+# Playwright's browser downloads (optional)
+.playwright/
+# Puppeteer browser binaries
+.chromium/
+.cache/
+
+# ─── OS Files ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── Editor / IDE ────────────────────────────────────────────────────
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+.idea/
+*.swp
+*.swo
+
+# ─── Misc ────────────────────────────────────────────────────────────
+*.pid
+*.seed
+*.tgz
+
+# Local testing data
+data/
+downloads/
+
+# Logs, scrape results, local artifacts
+*.json
+!package.json
+!tsconfig.json
+!eslint.config.js
